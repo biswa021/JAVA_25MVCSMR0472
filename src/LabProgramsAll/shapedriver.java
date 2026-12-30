@@ -1,4 +1,4 @@
-package LabProgramsAll.shapedriverruntimepoly04;
+package LabProgramsAll;
 
 class Shape {
 
